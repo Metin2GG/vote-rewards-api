@@ -8,7 +8,7 @@ Free REST API for Metin2 private server owners to reward players for voting on [
 2. **Your server checks** the API to verify the vote
 3. **Grant reward** if `voted: true`
 
-No C++ modifications needed ÔÇö purely server-side integration.
+No C++ modifications needed -- purely server-side integration.
 
 ## Quick Start
 
@@ -28,11 +28,11 @@ curl -H "X-API-Key: mg_live_YOUR_KEY" \
 
 ## Features
 
-- **Auto-claim** ÔÇö each vote claimed on first check, no double rewards
+- **Auto-claim** -- each vote claimed on first check, no double rewards
 - **12h cooldown** between votes per player
 - **HMAC-SHA256** webhook signatures
-- **Rate limit** ÔÇö 60 req/min, 1,000 req/hour
-- **Code examples** ÔÇö Python, PHP, Lua, C#, Node.js
+- **Rate limit** -- 60 req/min, 1,000 req/hour
+- **Code examples** -- Python, PHP, Lua, C#, Node.js
 
 ## API Endpoints
 
@@ -54,8 +54,8 @@ Generate your key from your server's management panel on [metin2.gg](https://met
 
 ## Documentation
 
-- **[Full Integration Guide](https://metin2.gg/en/vote-rewards/guide)** ÔÇö step-by-step setup
-- **[Vote Rewards Overview](https://metin2.gg/en/vote-rewards)** ÔÇö features & partner benefits
+- **[Full Integration Guide](https://metin2.gg/en/vote-rewards/guide)** -- step-by-step setup
+- **[Vote Rewards Overview](https://metin2.gg/en/vote-rewards)** -- features & partner benefits
 
 ## Code Examples
 
@@ -147,7 +147,7 @@ def verify_webhook(body: bytes, signature: str, secret: str) -> bool:
 | 401 | Missing/invalid API key |
 | 403 | Backlink removed from your website |
 | 429 | Rate limit exceeded |
-| 500 | Server error ÔÇö retry with backoff |
+| 500 | Server error -- retry with backoff |
 
 ## Setup Steps
 
@@ -160,18 +160,18 @@ def verify_webhook(body: bytes, signature: str, secret: str) -> bool:
 ## Partner Benefits
 
 With a verified backlink you get:
-- Ôťů Full REST API access
-- Ôťů 15% ranking boost
-- Ôťů Partner badge on your listing
-- ­čöť Analytics dashboard
-- ­čöť Embeddable vote widget
-- ­čöť Webhook notifications
+-  Full REST API access
+-  15% ranking boost
+-  Partner badge on your listing
+- Coming soon: Analytics dashboard
+- Coming soon: Embeddable vote widget
+- Coming soon: Webhook notifications
 
 ## Links
 
-- ­čîÉ [metin2.gg](https://metin2.gg) ÔÇö Best Metin2 Private Server Toplist 2026
-- ­čôľ [Integration Guide](https://metin2.gg/en/vote-rewards/guide)
-- ­čôŁ [Submit Your Server](https://metin2.gg/en/submit)
+-  [metin2.gg](https://metin2.gg) -- Best Metin2 Private Server Toplist 2026
+-  [Integration Guide](https://metin2.gg/en/vote-rewards/guide)
+-  [Submit Your Server](https://metin2.gg/en/submit)
 
 ## License
 
